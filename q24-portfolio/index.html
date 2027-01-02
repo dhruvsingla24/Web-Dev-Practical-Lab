@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhruv Singla - Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav-bar">
+      <a href="#top" class="brand">Dhruv Singla</a>
+      <button id="menuBtn" class="menu-btn" type="button">Menu</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="small-tag">Computer Science Student</p>
+        <h1>Hi, I am Dhruv Singla.</h1>
+        <p class="hero-text">
+          I build simple, responsive websites and practice Java problem solving.
+        </p>
+        <div class="btn-row">
+          <a href="#projects" class="btn">See Projects</a>
+          <a href="https://github.com/dhruvsingla24" target="_blank" rel="noopener noreferrer" class="btn btn-light">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2>About</h2>
+        <p>
+          I work mostly on my MacBook using VS Code, Git, GitHub, and Vercel. Right now I am
+          improving my HTML, CSS, JavaScript, and Data Structures &amp; Algorithms skills.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section soft-bg">
+      <div class="wrap">
+        <div class="projects-top">
+          <h2>Projects</h2>
+          <div class="filters">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web</button>
+            <button class="filter-btn" type="button" data-filter="java">Java</button>
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-type="web">
+            <span class="pill">Web</span>
+            <h3>Web Dev Practical Lab</h3>
+            <p>HTML, CSS, Flexbox, and Git exercises from my coursework.</p>
+            <a href="https://github.com/dhruvsingla24/Web-Dev-Practical-Lab" target="_blank" rel="noopener noreferrer">Repo</a>
+          </article>
+
+          <article class="card" data-type="web">
+            <span class="pill">Web</span>
+            <h3>PaperTrail</h3>
+            <p>Project showcase assets and a clean README setup.</p>
+            <a href="https://github.com/dhruvsingla24" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+
+          <article class="card" data-type="java">
+            <span class="pill">Java</span>
+            <h3>Java Lab</h3>
+            <p>Practice programs for loops, recursion, and basic data structures.</p>
+            <a href="https://github.com/dhruvsingla24/Java_LAB" target="_blank" rel="noopener noreferrer">Repo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <form id="contactForm" class="form">
+          <label>
+            Name
+            <input type="text" id="nameInput" required>
+          </label>
+          <label>
+            Email
+            <input type="email" id="emailInput" required>
+          </label>
+          <label>
+            Message
+            <textarea id="msgInput" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn">Send</button>
+          <p id="statusMsg" class="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Dhruv Singla</span>
+      <a href="#top">Top</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
