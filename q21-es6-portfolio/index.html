@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Singla — Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Dhruv Singla</h1>
+    <p>Frontend &amp; Java Lab Projects</p>
+  </header>
+
+  <main class="container">
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" class="filter-btn active" data-stack="all">All</button>
+      <button type="button" class="filter-btn" data-stack="Web">Web</button>
+      <button type="button" class="filter-btn" data-stack="Java">Java</button>
+    </div>
+
+    <section id="projects" class="grid" aria-live="polite"></section>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
